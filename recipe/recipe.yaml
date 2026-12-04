@@ -12,7 +12,7 @@ source:
   sha256: 0992084f45f119396b11654e5e93282a238f9cec4775a2954376247ffa01e8a6
 
 build:
-  number: 0
+  number: 1
   # The platforms conda-forge ships a `julia` package for AND builds natively.
   #
   # osx-arm64 is absent for a structural reason, not a missing dependency:
